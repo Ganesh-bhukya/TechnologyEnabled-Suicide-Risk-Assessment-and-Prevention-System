@@ -1,0 +1,346 @@
+.crisis-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.crisis-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.crisis-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.crisis-icon-large {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.crisis-header h1 {
+    font-size: 48px;
+    margin: 0 0 15px 0;
+    font-weight: 700;
+}
+
+.crisis-subtitle {
+    font-size: 20px;
+    opacity: 0.95;
+    margin: 0;
+}
+
+.immediate-crisis-alert {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.immediate-crisis-alert h2 {
+    color: #dc2626;
+    margin: 0 0 15px 0;
+    font-size: 28px;
+}
+
+.immediate-crisis-alert p {
+    color: #374151;
+    font-size: 18px;
+    margin: 0 0 25px 0;
+}
+
+.emergency-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.emergency-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 25px;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: white;
+}
+
+.emergency-btn.crisis {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.emergency-btn.danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.emergency-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn-icon {
+    font-size: 36px;
+}
+
+.btn-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.btn-label {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.btn-desc {
+    font-size: 14px;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.resources-section {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.resources-section h2 {
+    color: #1f2937;
+    margin: 0 0 10px 0;
+    font-size: 32px;
+}
+
+.section-description {
+    color: #6b7280;
+    margin: 0 0 30px 0;
+    font-size: 16px;
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.resource-card {
+    background: #f9fafb;
+    border: 2px solid #e5e7eb;
+    border-radius: 15px;
+    padding: 25px;
+    transition: all 0.2s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border-color: #667eea;
+}
+
+.resource-card.hotline-emergency {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+
+.resource-card.hotline-crisis {
+    border-color: #f59e0b;
+    background: #fffbeb;
+}
+
+.resource-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.resource-card h3 {
+    color: #1f2937;
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+.resource-description {
+    color: #6b7280;
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.resource-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 10px 0;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.resource-number {
+    font-size: 20px;
+    font-weight: 700;
+    color: #667eea;
+}
+
+.resource-availability {
+    font-size: 12px;
+    color: #10b981;
+    font-weight: 600;
+    background: #d1fae5;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.resource-contact {
+    color: #667eea;
+    font-weight: 600;
+    margin: 0;
+    font-size: 14px;
+}
+
+.resource-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.resource-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.resource-btn.call {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+}
+
+.resource-btn.text {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+}
+
+.resource-btn.visit {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.resource-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.safety-tips {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.safety-tips h2 {
+    color: #1f2937;
+    margin: 0 0 30px 0;
+    font-size: 32px;
+    text-align: center;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.tip-card {
+    text-align: center;
+    padding: 25px;
+    background: #f9fafb;
+    border-radius: 15px;
+    border: 2px solid #e5e7eb;
+}
+
+.tip-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.tip-card h3 {
+    color: #1f2937;
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.tip-card p {
+    color: #6b7280;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.crisis-disclaimer {
+    background: #fef3c7;
+    border: 2px solid #f59e0b;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+}
+
+.crisis-disclaimer p {
+    margin: 0;
+    color: #92400e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .crisis-container {
+        padding: 20px 10px;
+    }
+
+    .crisis-header h1 {
+        font-size: 32px;
+    }
+
+    .crisis-icon-large {
+        font-size: 60px;
+    }
+
+    .immediate-crisis-alert {
+        padding: 25px;
+    }
+
+    .emergency-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .resources-section {
+        padding: 25px;
+    }
+
+    .resources-section h2 {
+        font-size: 24px;
+    }
+
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+}

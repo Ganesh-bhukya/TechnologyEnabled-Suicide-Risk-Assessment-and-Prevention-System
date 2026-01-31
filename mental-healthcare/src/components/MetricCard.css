@@ -1,0 +1,90 @@
+.metric-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.metric-header h3 {
+    color: #2d3748;
+    font-size: 16px;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.metric-description {
+    color: #718096;
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.metric-value {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.current-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2d3748;
+}
+
+.unit {
+    font-size: 14px;
+    color: #718096;
+    font-weight: 500;
+}
+
+.metric-comparison {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.baseline-info {
+    display: flex;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.baseline-label {
+    color: #718096;
+}
+
+.baseline-value {
+    color: #4a5568;
+    font-weight: 600;
+}
+
+.deviation {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.deviation.positive {
+    color: #c53030;
+    background: #fed7d7;
+}
+
+.deviation.negative {
+    color: #2c5282;
+    background: #bee3f8;
+}
+
+.learning-baseline {
+    color: #718096;
+    font-size: 13px;
+    font-style: italic;
+}

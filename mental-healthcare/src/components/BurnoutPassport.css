@@ -1,0 +1,259 @@
+.burnout-passport {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.burnout-passport h2 {
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+    font-size: 1.75rem;
+}
+
+.disclaimer {
+    color: #718096;
+    font-size: 0.85rem;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.burnout-passport.loading,
+.burnout-passport.empty {
+    text-align: center;
+    padding: 3rem;
+    color: #718096;
+}
+
+.overall-score {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%);
+    border-radius: 12px;
+}
+
+.score-circle {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 1rem;
+}
+
+.score-circle svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.score-bg {
+    fill: none;
+    stroke: #e2e8f0;
+    stroke-width: 8;
+}
+
+.score-fill {
+    fill: none;
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dasharray 1s ease;
+}
+
+.score-fill.score-low_risk {
+    stroke: #48bb78;
+}
+
+.score-fill.score-moderate_risk {
+    stroke: #ed8936;
+}
+
+.score-fill.score-high_risk {
+    stroke: #f56565;
+}
+
+.score-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.score-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.score-label {
+    display: block;
+    font-size: 0.85rem;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.overall-message {
+    color: #4a5568;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.burnout-metrics {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.burnout-metric {
+    background: #f7fafc;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #cbd5e0;
+}
+
+.metric-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.metric-icon {
+    font-size: 1.75rem;
+}
+
+.metric-header h3 {
+    color: #2d3748;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.metric-bar {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+}
+
+.metric-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 0.8s ease;
+}
+
+/* Focus Stability Levels */
+.metric-fill.level-very_stable {
+    background: linear-gradient(90deg, #48bb78 0%, #38a169 100%);
+}
+
+.metric-fill.level-stable {
+    background: linear-gradient(90deg, #4299e1 0%, #3182ce 100%);
+}
+
+.metric-fill.level-moderate {
+    background: linear-gradient(90deg, #ed8936 0%, #dd6b20 100%);
+}
+
+.metric-fill.level-unstable {
+    background: linear-gradient(90deg, #f56565 0%, #e53e3e 100%);
+}
+
+/* Sleep Disruption Levels */
+.metric-fill.level-healthy {
+    background: linear-gradient(90deg, #48bb78 0%, #38a169 100%);
+}
+
+.metric-fill.level-mild {
+    background: linear-gradient(90deg, #4299e1 0%, #3182ce 100%);
+}
+
+.metric-fill.level-severe {
+    background: linear-gradient(90deg, #f56565 0%, #e53e3e 100%);
+}
+
+/* Engagement Trends */
+.metric-fill.trend-increasing {
+    background: linear-gradient(90deg, #48bb78 0%, #38a169 100%);
+}
+
+.metric-fill.trend-slightly_increasing {
+    background: linear-gradient(90deg, #4299e1 0%, #3182ce 100%);
+}
+
+.metric-fill.trend-stable {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.metric-fill.trend-slightly_decreasing {
+    background: linear-gradient(90deg, #ed8936 0%, #dd6b20 100%);
+}
+
+.metric-fill.trend-decreasing {
+    background: linear-gradient(90deg, #f56565 0%, #e53e3e 100%);
+}
+
+.metric-explanation {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
+}
+
+.metric-details {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.85rem;
+    color: #718096;
+    margin-top: 0.5rem;
+}
+
+.metric-recommendation {
+    background: #edf2f7;
+    padding: 0.75rem;
+    border-radius: 8px;
+    color: #2d3748;
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+    border-left: 3px solid #667eea;
+}
+
+.refresh-btn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.refresh-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 768px) {
+    .burnout-passport {
+        padding: 1rem;
+    }
+
+    .score-circle {
+        width: 120px;
+        height: 120px;
+    }
+
+    .score-number {
+        font-size: 2rem;
+    }
+}

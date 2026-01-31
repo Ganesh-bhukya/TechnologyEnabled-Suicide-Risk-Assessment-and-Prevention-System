@@ -1,0 +1,76 @@
+.emergency-button {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    border: 3px solid white;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 30px rgba(229, 62, 62, 0.5);
+    transition: all 0.3s ease;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.15rem;
+    animation: pulse 2s infinite;
+}
+
+.emergency-button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 40px rgba(229, 62, 62, 0.7);
+    background: linear-gradient(135deg, #fc8181 0%, #e53e3e 100%);
+}
+
+.emergency-button:active {
+    transform: scale(1.05);
+}
+
+.emergency-icon {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.emergency-text {
+    font-size: 0.65rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 6px 30px rgba(229, 62, 62, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 6px 30px rgba(229, 62, 62, 0.8), 0 0 0 10px rgba(229, 62, 62, 0.1);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .emergency-button {
+        bottom: 1.5rem;
+        right: 1.5rem;
+        width: 60px;
+        height: 60px;
+    }
+
+    .emergency-icon {
+        font-size: 1.5rem;
+    }
+
+    .emergency-text {
+        font-size: 0.6rem;
+    }
+}

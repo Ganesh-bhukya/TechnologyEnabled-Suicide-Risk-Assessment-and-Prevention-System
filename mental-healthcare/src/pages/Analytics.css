@@ -1,0 +1,268 @@
+.analytics-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.analytics-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    color: #718096;
+    font-size: 1.1rem;
+}
+
+.analyze-btn {
+    display: block;
+    margin: 0 auto 2rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.analyze-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.analyze-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.analytics-section {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.analytics-section h2 {
+    color: #2d3748;
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+}
+
+.drift-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.metric-card {
+    background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #e2e8f0;
+}
+
+.metric-card h3 {
+    color: #4a5568;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+.score-display {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.score-label {
+    color: #718096;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.risk-badge {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.risk-stable {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.risk-moderate {
+    background: #feebc8;
+    color: #7c2d12;
+}
+
+.risk-high {
+    background: #fed7d7;
+    color: #742a2a;
+}
+
+.drift-details {
+    margin-top: 2rem;
+}
+
+.drift-details h3 {
+    color: #2d3748;
+    margin-bottom: 1rem;
+}
+
+.pattern-item {
+    background: #f7fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #cbd5e0;
+}
+
+.pattern-item.drifting {
+    border-left-color: #f56565;
+    background: #fff5f5;
+}
+
+.pattern-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.pattern-name {
+    font-weight: 600;
+    color: #2d3748;
+    text-transform: capitalize;
+}
+
+.pattern-status {
+    padding: 0.25rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.pattern-status.ok {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.pattern-status.alert {
+    background: #fed7d7;
+    color: #742a2a;
+}
+
+.pattern-explanation {
+    color: #4a5568;
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
+}
+
+.severity-bar {
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 0.5rem;
+}
+
+.severity-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f56565 0%, #c53030 100%);
+    transition: width 0.3s ease;
+}
+
+.withdrawal-summary {
+    text-align: center;
+    padding: 2rem;
+}
+
+.withdrawal-flag {
+    display: inline-block;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.withdrawal-flag.detected {
+    background: #fed7d7;
+    color: #742a2a;
+}
+
+.withdrawal-flag.normal {
+    background: #c6f6d5;
+    color: #22543d;
+}
+
+.withdrawal-message {
+    color: #4a5568;
+    font-size: 1.1rem;
+}
+
+.recommendations {
+    background: #edf2f7;
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-top: 1.5rem;
+}
+
+.recommendations h3 {
+    color: #2d3748;
+    margin-bottom: 1rem;
+}
+
+.recommendations ul {
+    list-style: none;
+    padding: 0;
+}
+
+.recommendations li {
+    padding: 0.75rem;
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+    color: #4a5568;
+    border-left: 3px solid #667eea;
+}
+
+@media (max-width: 768px) {
+    .analytics-container {
+        padding: 1rem;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+    .drift-summary {
+        grid-template-columns: 1fr;
+    }
+}
